@@ -206,9 +206,11 @@ body {
     }
 
     .hero {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
         padding: 55px 7%;
-        gap: 45px;
+        gap: 35px;
     }
 
     .hero-content {
