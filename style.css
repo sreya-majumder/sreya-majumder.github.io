@@ -922,3 +922,16 @@ body {
     object-position: center top;
     display: block;
 }
+
+
+@media (max-width: 650px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-image {
+        order: -1;
+    }
+}
